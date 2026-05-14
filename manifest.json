@@ -1,0 +1,32 @@
+{
+  "name": "Gym Cat Cockpit",
+  "short_name": "Gym Cat",
+  "description": "Rutina femenina premium estilo cockpit.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#16091D",
+  "theme_color": "#D96CBE",
+  "lang": "es",
+  "icons": [
+    {
+      "src": "gymcat-icon-180-v1.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "gymcat-icon-192-v1.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "gymcat-icon-512-v1.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
